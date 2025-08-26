@@ -1,0 +1,6 @@
+{
+  "tools": [
+    {"name": "temp1", "url": "https://example.com/temp1"},
+    {"name": "temp2", "url": "https://example.com/temp2"}
+  ]
+}
